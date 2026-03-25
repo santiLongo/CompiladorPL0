@@ -1,0 +1,23 @@
+# Compilados
+out/
+dist/
+build/
+*.class
+*.jar
+
+# Archivos temporales de herramientas
+sources.txt
+compollydbg.txt
+
+# IntelliJ
+.idea/
+*.iml
+
+# NetBeans
+nbproject/private/
+nbbuild/
+nbdist/
+nb-configuration.xml
+
+# macOS
+.DS_Store

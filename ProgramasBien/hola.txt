@@ -1,0 +1,6 @@
+ConST A = 1, F = 3;
+VAR Capuchino, Cafe;
+procedure MULTIPLICAR; 
+var A, B;
+;
+.
